@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AHMED MAGDY | MAGDY WEAR - البس زي الملوك</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">🔥 شحن مجاني لأي أوردر فوق 1500 جنيه | الدفع عند الاستلام | استبدال مجاني خلال 14 يوم</div>
+
+<nav>
+  <div class="logo">AHMED <span>MAGDY</span></div>
+  <div class="links">
+    <a href="#">الرئيسية</a>
+    <a href="#shop">الكولكشن</a>
+    <a href="#reviews">آراء العملاء</a>
+    <a href="#about">عن البراند</a>
+  </div>
+  <div class="nav-actions">
+    <input id="searchInput" placeholder="دور على منتج..." oninput="searchProducts()">
+    <button class="cart" onclick="openCart()">🛒 السلة (<span id="cartCount">0</span>)</button>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-text">
+    <span class="tag">✨ NEW COLLECTION 2026 - WINTER + SUMMER</span>
+    <h1>البس زي<br><span>الملوك.</span><br>البس MAGDY.</h1>
+    <p>براند لبس مصري بستايل عالمي. خامات نضيفة، قصات مظبوطة، وأسعار في المتناول.</p>
+    <div class="hero-btns">
+      <button class="btn1" onclick="goToShop()">تسوق دلوقتي 🔥</button>
+      <a class="btn2" href="https://instagram.com/ahmed148magdy" target="_blank">تابعني انستجرام 📸</a>
+    </div>
+    <p class="rating">⭐ 4.9 - أكتر من 2,500 عميل مبسوط | +120 موديل</p>
+  </div>
+  <div class="hero-img" onclick="openImage('ahmed7.jpeg')">
+    <img src="ahmed7.jpeg" alt="Ahmed Magdy">
+    <div class="badge">AHMED MAGDY 👑<br><span>Founder & CEO</span></div>
+  </div>
+</div>
+
+<div class="section" id="shop">
+  <h2>الكولكشن الجديد 🔥</h2>
+  <p class="sub">دوس على أي صورة عشان تكبر - اختار مقاسك ولونك</p>
+
+  <div class="filters">
+    <button class="fbtn active" onclick="filterCat('all',this)">الكل</button>
+    <button class="fbtn" onclick="filterCat('winter',this)">شتوي 🧥</button>
+    <button class="fbtn" onclick="filterCat('summer',this)">صيفي ☀️</button>
+    <button class="fbtn" onclick="filterCat('street',this)">ستريت 👟</button>
+  </div>
+
+  <div class="grid" id="grid">
+    <div class="card" data-cat="winter" data-name="سويت شيرت شلال">
+      <img src="ahmed7.jpeg" onclick="openImage('ahmed7.jpeg')">
+      <div class="card-info"><h3>سويت شيرت MAGDY أسود - لوك الشلال ✌️</h3><p class="desc">خامة قطن تقيل - مبطن من جوه</p>
+      <div class="sizes"><button onclick="selectSize(this)">M</button><button onclick="selectSize(this)">L</button><button class="sel" onclick="selectSize(this)">XL</button><button onclick="selectSize(this)">XXL</button></div>
+      <div class="colors"><span class="c black sel" onclick="selectColor(this)"></span><span class="c gray" onclick="selectColor(this)"></span><span class="c white" onclick="selectColor(this)"></span></div>
+      <div class="price"><span class="old">1200 ج</span> 850 ج <span class="save">وفّر 350 ج</span></div>
+      <button onclick="addToCart('سويت شيرت شلال - 850ج', this)">أضف للسلة 🛒</button></div>
+    </div>
+
+    <div class="card" data-cat="winter" data-name="ترينج أسود">
+      <img src="ahmed1.jpeg" onclick="openImage('ahmed1.jpeg')">
+      <div class="card-info"><h3>ترينج MAGDY أسود كامل - لوك الشتا</h3><p class="desc">ترينج كامل قطعتين - سويت شيرت + بنطلون</p>
+      <div class="sizes"><button onclick="selectSize(this)">M</button><button onclick="selectSize(this)">L</button><button class="sel" onclick="selectSize(this)">XL</button><button onclick="selectSize(this)">XXL</button></div>
+      <div class="colors"><span class="c black sel" onclick="selectColor(this)"></span><span class="c gray" onclick="selectColor(this)"></span></div>
+      <div class="price"><span class="old">1800 ج</span> 1350 ج <span class="save">وفّر 450 ج</span></div>
+      <button onclick="addToCart('ترينج أسود - 1350ج', this)">أضف للسلة 🛒</button></div>
+    </div>
+
+    <div class="card" data-cat="winter" data-name="سويت شيرت نضارة">
+      <img src="ahmed2.jpeg" onclick="openImage('ahmed2.jpeg')">
+      <div class="card-info"><h3>سويت شيرت MAGDY - بالنضارة 😎</h3><p class="desc">ستايل كلاسيك - ينفع خروجات وسهرات</p>
+      <div class="sizes"><button onclick="selectSize(this)">M</button><button class="sel" onclick="selectSize(this)">L</button><button onclick="selectSize(this)">XL</button></div>
+      <div class="colors"><span class="c black sel" onclick="selectColor(this)"></span><span class="c white" onclick="selectColor(this)"></span></div>
+      <div class="price"><span class="old">1200 ج</span> 850 ج</div>
+      <button onclick="addToCart('سويت شيرت نضارة - 850ج', this)">أضف للسلة 🛒</button></div>
+    </div>
+
+    <div class="card" data-cat="summer" data-name="طقم الصحراء">
+      <img src="ahmed3.jpeg" onclick="openImage('ahmed3.jpeg')">
+      <div class="card-info"><h3>طقم MAGDY صيفي - لوك الصحراء 🏜️</h3><p class="desc">خامة خفيفة - مريحة في الحر</p>
+      <div class="sizes"><button onclick="selectSize(this)">M</button><button class="sel" onclick="selectSize(this)">L</button><button onclick="selectSize(this)">XL</button></div>
+      <div class="colors"><span class="c maroon sel" onclick="selectColor(this)"></span><span class="c black" onclick="selectColor(this)"></span></div>
+      <div class="price"><span class="old">1500 ج</span> 1100 ج</div>
+      <button onclick="addToCart('طقم الصحراء - 1100ج', this)">أضف للسلة 🛒</button></div>
+    </div>
+
+    <div class="card" data-cat="street" data-name="طقم ستريت">
+      <img src="ahmed4.jpeg" onclick="openImage('ahmed4.jpeg')">
+      <div class="card-info"><h3>طقم MAGDY ستريت - أبيض + أسود</h3><p class="desc">تيشيرت أوفر سايز + بنطلون واسع</p>
+      <div class="sizes"><button onclick="selectSize(this)">M</button><button class="sel" onclick="selectSize(this)">L</button><button onclick="selectSize(this)">XL</button></div>
+      <div class="colors"><span class="c white sel" onclick="selectColor(this)"></span><span class="c black" onclick="selectColor(this)"></span></div>
+      <div class="price"><span class="old">1300 ج</span> 950 ج</div>
+      <button onclick="addToCart('طقم ستريت - 950ج', this)">أضف للسلة 🛒</button></div>
+    </div>
+
+    <div class="card" data-cat="summer" data-name="طقم بينك">
+      <img src="ahmed5.jpeg" onclick="openImage('ahmed5.jpeg')">
+      <div class="card-info"><h3>طقم MAGDY صيفي - بينك + شورت 🩷</h3><p class="desc">طقم صيفي كامل - تيشيرت + شورت</p>
+      <div class="sizes"><button onclick="selectSize(this)">M</button><button class="sel" onclick="selectSize(this)">L</button><button onclick="selectSize(this)">XL</button></div>
+      <div class="colors"><span class="c pink sel" onclick="selectColor(this)"></span><span class="c white" onclick="selectColor(this)"></span></div>
+      <div class="price"><span class="old">1200 ج</span> 850 ج</div>
+      <button onclick="addToCart('طقم بينك - 850ج', this)">أضف للسلة 🛒</button></div>
+    </div>
+
+    <div class="card" data-cat="winter" data-name="لوك جديد">
+      <img src="ahmed6.jpeg" onclick="openImage('ahmed6.jpeg')">
+      <div class="card-info"><h3>لوك MAGDY الجديد - كولكشن 2026</h3><p class="desc">أجدد لوك في الكولكشن - خامة فخمة</p>
+      <div class="sizes"><button onclick="selectSize(this)">M</button><button class="sel" onclick="selectSize(this)">L</button><button onclick="selectSize(this)">XL</button></div>
+      <div class="colors"><span class="c black sel" onclick="selectColor(this)"></span><span class="c gray" onclick="selectColor(this)"></span></div>
+      <div class="price"><span class="old">1400 ج</span> 1000 ج</div>
+      <button onclick="addToCart('لوك جديد - 1000ج', this)">أضف للسلة 🛒</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="section" id="reviews">
+  <h2>عملائنا بيقولوا إيه؟ 💬</h2>
+  <div class="reviews">
+    <div class="rev"><p>⭐⭐⭐⭐⭐</p><p>"الخامة أحسن من الصور بكتير، والترينج مظبوط عليا بالظبط"</p><b>- يوسف من القاهرة</b></div>
+    <div class="rev"><p>⭐⭐⭐⭐⭐</p><p>"طلبت الصبح وصلني تاني يوم، والتعامل محترم جدا"</p><b>- كريم من الجيزة</b></div>
+    <div class="rev"><p>⭐⭐⭐⭐⭐</p><p>"تاني مرة أطلب من MAGDY، الستايل فعلا مختلف"</p><b>- عمر من الإسكندرية</b></div>
+  </div>
+</div>
+
+<div class="about" id="about">
+  <img src="ahmed7.jpeg" alt="Ahmed" onclick="openImage('ahmed7.jpeg')">
+  <div>
+    <h2>أنا أحمد مجدي 👑</h2>
+    <p>بدأت البراند ده من الصفر، عشان كنت عايز لبس شكله غالي وخامته نضيفة بس بسعر الشباب تقدر عليه. كل قطعة بتتعمل بحب وبتركيز في التفاصيل.</p>
+    <div class="stats">
+      <div class="stat"><b>+2500</b>عميل</div>
+      <div class="stat"><b>+120</b>موديل</div>
+      <div class="stat"><b>4.9 ⭐</b>تقييم</div>
+    </div>
+    <div class="socials">
+      <a href="https://instagram.com/ahmed148magdy" target="_blank">📸 انستجرام</a>
+      <a href="https://facebook.com/ahmedm.magdy.773" target="_blank">📘 فيسبوك</a>
+      <a href="https://wa.me/201030884702" target="_blank">💬 واتساب</a>
+    </div>
+  </div>
+</div>
+
+<div id="cartDrawer" class="drawer">
+  <div class="drawer-box">
+    <h3>🛒 سلتك <button onclick="closeCart()" style="float:left">✕</button></h3>
+    <div id="cartItems"></div>
+    <div id="total" style="font-weight:900;margin:15px 0;font-size:20px"></div>
+    <input id="custName" placeholder="اسمك بالكامل *">
+    <input id="custPhone" placeholder="رقم موبايلك *">
+    <input id="custAddress" placeholder="عنوانك بالتفصيل *">
+    <button class="btn1" style="width:100%;margin-top:10px" onclick="checkoutWhatsApp()">اطلب على الواتساب 💬</button>
+    <p style="font-size:13px;color:#888;margin-top:10px;text-align:center">الدفع عند الاستلام - استبدال مجاني خلال 14 يوم</p>
+  </div>
+</div>
+
+<div id="imgModal" class="modal" onclick="this.style.display='none'"><img id="modalImg"></div>
+
+<a class="whats" href="https://wa.me/201030884702" target="_blank">اطلب واتساب 💬</a>
+
+<footer>
+  <b>AHMED MAGDY - MAGDY WEAR</b><br><br>
+  <a href="https://instagram.com/ahmed148magdy" target="_blank">انستجرام</a> | <a href="https://facebook.com/ahmedm.magdy.773" target="_blank">فيسبوك</a> | <a href="https://wa.me/201000000000" target="_blank">واتساب</a><br><br>
+  شحن لكل المحافظات | الدفع عند الاستلام | استبدال مجاني خلال 14 يوم<br>
+  © 2026 Ahmed Magdy
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

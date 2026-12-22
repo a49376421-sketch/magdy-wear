@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AHMED MAGDY | MAGDY WEAR</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif}
+body{background:#0a0a0a;color:#fff;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+/* NAV */
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:#000000cc;backdrop-filter:blur(15px);z-index:100;border-bottom:1px solid #ffffff15}
+.logo{font-size:26px;font-weight:900;letter-spacing:2px}
+.logo span{color:#d4af37}
+nav .links a{margin:0 14px;color:#ccc;font-weight:700}
+nav .links a:hover{color:#d4af37}
+.cart{background:#d4af37;color:#000;padding:10px 22px;border-radius:50px;font-weight:900;border:none;cursor:pointer}
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;padding:100px 5% 50px;gap:40px;flex-wrap:wrap;background:radial-gradient(circle at 80% 20%,#d4af3722,transparent 50%)}
+.hero-text{flex:1;min-width:300px}
+.hero-text .tag{background:#d4af3722;color:#d4af37;padding:8px 18px;border-radius:50px;font-weight:700;font-size:14px}
+.hero-text h1{font-size:clamp(42px,7vw,78px);line-height:1.05;margin:20px 0;font-weight:900}
+.hero-text h1 span{color:#d4af37}
+.hero-text p{color:#aaa;font-size:18px;line-height:1.8;max-width:520px}
+.hero-btns{margin-top:30px;display:flex;gap:15px;flex-wrap:wrap}
+.btn1{background:#d4af37;color:#000;padding:15px 35px;border-radius:50px;font-weight:900;border:none;cursor:pointer;font-size:17px}
+.btn2{background:transparent;color:#fff;padding:15px 35px;border-radius:50px;font-weight:900;border:1px solid #fff;cursor:pointer;font-size:17px}
+.hero-img{flex:1;min-width:300px;text-align:center;position:relative}
+.hero-img img{width:100%;max-width:420px;height:520px;object-fit:cover;border-radius:30px;border:3px solid #d4af37;box-shadow:0 0 60px #d4af3755}
+.badge{position:absolute;bottom:20px;right:20px;background:#fff;color:#000;padding:12px 20px;border-radius:15px;font-weight:900;box-shadow:0 10px 30px #000}
+/* SECTION */
+.section{padding:60px 5%}
+.section h2{font-size:36px;text-align:center;margin-bottom:10px}
+.section p.sub{text-align:center;color:#888;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#151515;border:1px solid #ffffff15;border-radius:20px;overflow:hidden;transition:.3s;cursor:pointer}
+.card:hover{transform:translateY(-8px);border-color:#d4af37}
+.card img{width:100%;height:320px;object-fit:cover}
+.card-info{padding:18px}
+.card-info h3{font-size:19px}
+.card-info .price{color:#d4af37;font-weight:900;font-size:20px;margin-top:8px}
+.card-info .old{color:#777;text-decoration:line-through;font-size:14px;margin-right:8px}
+.card-info button{width:100%;margin-top:12px;background:#fff;color:#000;border:none;padding:12px;border-radius:12px;font-weight:900;cursor:pointer}
+.card-info button:hover{background:#d4af37}
+/* ABOUT */
+.about{display:flex;gap:30px;flex-wrap:wrap;align-items:center;background:#111;padding:60px 5%;border-radius:30px;margin:0 5%}
+.about img{width:320px;height:380px;object-fit:cover;border-radius:20px}
+.about div{flex:1;min-width:280px}
+.about h2{font-size:32px;margin-bottom:15px}
+.about p{color:#aaa;line-height:1.9;font-size:17px}
+.stats{display:flex;gap:20px;margin-top:25px;flex-wrap:wrap}
+.stat{background:#000;padding:15px 25px;border-radius:15px;text-align:center;border:1px solid #ffffff15}
+.stat b{font-size:24px;color:#d4af37;display:block}
+/* FOOTER */
+footer{text-align:center;padding:40px;color:#777;border-top:1px solid #ffffff15;margin-top:60px}
+footer b{color:#fff}
+.whats{position:fixed;bottom:20px;left:20px;background:#25D366;color:#fff;padding:14px 22px;border-radius:50px;font-weight:900;z-index:200;box-shadow:0 10px 30px #25D36655}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">AHMED <span>MAGDY</span></div>
+  <div class="links">
+    <a href="#">الرئيسية</a>
+    <a href="#shop">الكولكشن</a>
+    <a href="#about">عن البراند</a>
+  </div>
+  <button class="cart" onclick="alert('السلة لسه فاضية، اختار حاجة 😍')">🛒 السلة</button>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-text">
+    <span class="tag">✨ NEW COLLECTION 2026</span>
+    <h1>البس زي<br><span>الملوك.</span><br>البس MAGDY.</h1>
+    <p>براند لبس مصري بستايل عالمي. خامات نضيفة، قصات مظبوطة، وأسعار في المتناول. ده مش مجرد لبس، دي شخصيتك.</p>
+    <div class="hero-btns">
+      <button class="btn1" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">تسوق دلوقتي 🔥</button>
+      <button class="btn2">شوف الكولكشن</button>
+    </div>
+    <p style="margin-top:20px;color:#d4af37;font-weight:700">⭐ 4.9 - أكتر من 2,500 عميل مبسوط</p>
+  </div>
+  <div class="hero-img">
+    <!-- غير الصورة دي بصورتك انت -->
+    <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?w=800&q=80" alt="Ahmed Magdy">
+    <div class="badge">AHMED MAGDY 👑<br><span style="font-size:12px;color:#666">Founder & CEO</span></div>
+  </div>
+</div>
+
+<!-- SHOP -->
+<div class="section" id="shop">
+  <h2>الكولكشن الجديد 🔥</h2>
+  <p class="sub">أجمد قطع نزلت السنة دي</p>
+  <div class="grid">
+    <div class="card"><img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80"><div class="card-info"><h3>هودي MAGDY أوفر سايز</h3><div class="price"><span class="old">1200 ج</span> 850 ج</div><button onclick="alert('تمت الإضافة للسلة ✅')">أضف للسلة</button></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&q=80"><div class="card-info"><h3>تيشيرت MAGDY بريميوم</h3><div class="price"><span class="old">650 ج</span> 450 ج</div><button onclick="alert('تمت الإضافة للسلة ✅')">أضف للسلة</button></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80"><div class="card-info"><h3>جينز Dsquared ستايل</h3><div class="price"><span class="old">1500 ج</span> 1100 ج</div><button onclick="alert('تمت الإضافة للسلة ✅')">أضف للسلة</button></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80"><div class="card-info"><h3>جاكيت MAGDY شتوي</h3><div class="price"><span class="old">2200 ج</span> 1750 ج</div><button onclick="alert('تمت الإضافة للسلة ✅')">أضف للسلة</button></div></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div class="about" id="about">
+  <!-- غير الصورة دي بصورتك انت -->
+  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Ahmed">
+  <div>
+    <h2>أنا أحمد مجدي 👑</h2>
+    <p>بدأت البراند ده من الصفر، عشان كنت عايز لبس شكله غالي وخامته نضيفة بس بسعر الشباب تقدر عليه. كل قطعة بتتعمل بحب وبتركيز في التفاصيل، عشان لما تلبسها تحس انك لابس حاجة مختلفة.</p>
+    <div class="stats">
+      <div class="stat"><b>+2500</b>عميل</div>
+      <div class="stat"><b>+120</b>موديل</div>
+      <div class="stat"><b>4.9 ⭐</b>تقييم</div>
+    </div>
+  </div>
+</div>
+
+<a class="whats" href="https://wa.me/201000000000" target="_blank">اطلب واتساب 💬</a>
+
+<footer>
+  <b>AHMED MAGDY - MAGDY WEAR</b><br><br>
+  شحن لكل المحافظات | الدفع عند الاستلام | استبدال مجاني<br>
+  © 2026 Ahmed Magdy. All Rights Reserved.
+</footer>
+
+</body>
+</html>
